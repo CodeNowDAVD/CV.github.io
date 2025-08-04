@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dan Mayhuire - CV Profesional</title>
+  <link rel="icon" href="dan.jpg" type="image/jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #eef2f7;
+      color: #2c3e50;
+      line-height: 1.6;
+    }
+
+    .cv-wrapper {
+      max-width: 940px;
+      margin: 2.5rem auto;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+      overflow: hidden;
+    }
+
+    header {
+      background: linear-gradient(to right, #4b6cb7, #182848);
+      color: white;
+      padding: 2.5rem 2rem;
+      text-align: center;
+    }
+
+    .profile-photo {
+      width: 130px;
+      height: 130px;
+      margin: 0 auto 1rem;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 3px solid white;
+      box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .profile-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    header h1 {
+      font-size: 2.4rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header .subtitle {
+      font-size: 1.15rem;
+      opacity: 0.95;
+    }
+
+    .contact {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 1.3rem;
+      font-size: 0.92rem;
+    }
+
+    .contact span::before {
+      content: '●';
+      margin-right: 6px;
+      color: #f39c12;
+    }
+
+    main {
+      padding: 2.2rem;
+    }
+
+    section {
+      margin-bottom: 2.2rem;
+    }
+
+    .section-title {
+      font-size: 1.35rem;
+      font-weight: 600;
+      border-left: 5px solid #2980b9;
+      padding-left: 0.7rem;
+      margin-bottom: 1rem;
+      color: #2c3e50;
+    }
+
+    .text-block {
+      text-align: justify;
+      color: #4d4d4d;
+    }
+
+    .list-item {
+      margin-bottom: 0.6rem;
+      color: #555;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 0.7rem;
+      margin-top: 1rem;
+    }
+
+    .skill {
+      background: #dceefb;
+      color: #005f99;
+      font-size: 0.87rem;
+      padding: 0.5rem 0.75rem;
+      border-radius: 8px;
+      border: 1px solid #b1d8f7;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+    }
+
+    .skill i {
+      font-size: 1rem;
+    }
+
+    .project {
+      background: #f9f9f9;
+      border-left: 5px solid #27ae60;
+      padding: 1.2rem;
+      border-radius: 10px;
+      margin-bottom: 1.4rem;
+      transition: all 0.3s ease;
+    }
+
+    .project:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    .project h3 {
+      margin-bottom: 0.4rem;
+      font-size: 1.1rem;
+    }
+
+    .project p {
+      font-size: 0.94rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .links {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-top: 0.7rem;
+    }
+
+    .link {
+      color: #2980b9;
+      text-decoration: none;
+      border: 1px solid #2980b9;
+      border-radius: 20px;
+      padding: 0.4rem 0.9rem;
+      font-size: 0.87rem;
+      transition: all 0.3s ease;
+    }
+
+    .link:hover {
+      background: #2980b9;
+      color: white;
+    }
+
+    footer {
+      background: #182848;
+      color: white;
+      text-align: center;
+      padding: 1.7rem;
+      font-style: italic;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 600px) {
+      .profile-photo {
+        width: 100px;
+        height: 100px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="cv-wrapper">
+    <header>
+      <div class="profile-photo">
+        <img src="dan.jpg" alt="Foto de Dan Mayhuire">
+      </div>
+      <h1>Dan Mayhuire</h1>
+      <p class="subtitle">Estudiante de Ingeniería de Sistemas</p>
+      <div class="contact">
+        <span>dan.mayhuire@example.com</span>
+        <span>+51 935 069 460</span>
+        <span>Juliaca, Perú</span>
+        <span><a href="https://github.com/MiraclePrayGod" target="_blank" style="color:white; text-decoration:underline;">GitHub</a></span>
+        <span><a href="https://linkedin.com/in/dan-mayhuire" target="_blank" style="color:white; text-decoration:underline;">LinkedIn</a></span>
+      </div>
+    </header>
+    <main>
+      <section>
+        <h2 class="section-title">Perfil Profesional</h2>
+        <p class="text-block">
+          Estudiante de Ingeniería de Sistemas (5to ciclo) en Universidad Peruana Unión, sede Juliaca. Apasionado por la programación orientada a objetos y el desarrollo backend. Manejo intermedio de Java y Spring Boot, con participación en proyectos académicos y hackathons. Comprometido con el aprendizaje continuo, calidad de código y colaboración en equipo.
+        </p>
+      </section>
+      <section>
+        <h2 class="section-title">Formación Académica</h2>
+        <p class="text-block"><strong>Ingeniería de Sistemas</strong> – Universidad Peruana Unión, Juliaca (En curso)</p>
+      </section>
+      <section>
+        <h2 class="section-title">Competencias Técnicas</h2>
+        <div class="skills-grid">
+          <div class="skill"><i class="fab fa-java"></i> Java</div>
+          <div class="skill"><i class="fas fa-leaf"></i> Spring Boot</div>
+          <div class="skill"><i class="fab fa-html5"></i> HTML</div>
+          <div class="skill"><i class="fab fa-css3-alt"></i> CSS</div>
+          <div class="skill"><i class="fab fa-js"></i> JavaScript</div>
+          <div class="skill"><i class="fab fa-angular"></i> Angular</div>
+          <div class="skill"><i class="fab fa-react"></i> React</div>
+          <div class="skill"><i class="fas fa-database"></i> MySQL</div>
+          <div class="skill"><i class="fab fa-git-alt"></i> Git</div>
+          <div class="skill"><i class="fab fa-github"></i> GitHub</div>
+          <div class="skill"><i class="fas fa-cube"></i> POO</div>
+          <div class="skill"><i class="fas fa-key"></i> JWT</div>
+          <div class="skill"><i class="fas fa-plug"></i> REST APIs</div>
+        </div>
+      </section>
+      <section>
+        <h2 class="section-title">Proyectos</h2>
+        <div class="project">
+          <h3>Sistema de Facturación</h3>
+          <p>Aplicación de gestión con arquitectura de microservicios. Incluye validaciones, exportación a Excel y autenticación JWT.</p>
+          <div class="skills-grid">
+            <div class="skill"><i class="fas fa-leaf"></i> Spring Boot</div>
+            <div class="skill"><i class="fab fa-react"></i> React</div>
+            <div class="skill"><i class="fas fa-database"></i> MySQL</div>
+          </div>
+          <div class="links">
+            <a href="https://github.com/MiraclePrayGod/push" class="link" target="_blank">Código Backend</a>
+            <a href="https://github.com/MiraclePrayGod/frontend" class="link" target="_blank">Código Frontend</a>
+          </div>
+        </div>
+        <div class="project">
+          <h3>App 3D Interactiva</h3>
+          <p>Proyecto universitario colaborativo con entorno 3D y modelado con Three.js. Participación en diseño UI y navegación.</p>
+          <div class="skills-grid">
+            <div class="skill"><i class="fas fa-cube"></i> Three.js</div>
+            <div class="skill"><i class="fab fa-html5"></i> HTML</div>
+            <div class="skill"><i class="fab fa-css3-alt"></i> CSS</div>
+          </div>
+          <div class="links">
+            <a href="https://github.com/MiraclePrayGod/3d" class="link" target="_blank">Ver en GitHub</a>
+          </div>
+        </div>
+      </section>
+      <section>
+        <h2 class="section-title">Logros y Experiencia</h2>
+        <ul>
+          <li class="list-item">Proyectos académicos del 1er al 5to ciclo, aplicando buenas prácticas</li>
+          <li class="list-item">Participación en hackathons universitarios</li>
+          <li class="list-item">Especialización backend con Spring Boot</li>
+        </ul>
+      </section>
+    </main>
+    <footer>
+      "Motivado por el aprendizaje constante, busco aportar soluciones técnicas funcionales y efectivas en entornos colaborativos."
+    </footer>
+  </div>
+</body>
+</html>
